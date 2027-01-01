@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MS Arch Studio — Mimari Tasarım &amp; AutoCAD Plugin Mağazası</title>
+  <meta name="description" content="MS Arch Studio: Mimari portfolyo, kurumsal tasarım stüdyosu ve mimarlık öğrencileri ile ofisler için yüksek verimli AutoCAD eklentileri." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23111214'/%3E%3Cpath d='M14 46V18h7l11 16 11-16h7v28h-6.5V28.5L32 44.5 20.5 28.5V46H14z' fill='%23F7F6F2'/%3E%3Crect x='46' y='12' width='6' height='6' fill='%2338BDF8'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="MS Arch Studio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect x="1" y="1" width="34" height="34" rx="6" stroke="currentColor" stroke-width="1.6" />
+            <path d="M9 26V10h3.6l5.4 8.2L23.4 10H27v16h-3.4V15.7L18 24l-5.6-8.3V26H9z" fill="currentColor" />
+            <rect x="25.5" y="6.5" width="4" height="4" fill="#2563EB" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">MS Arch Studio</span>
+          <span class="brand-sub">ARCHITECTURE · CAD LAB</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#projects" data-i18n="nav.projects">Projeler</a>
+        <a href="#plugins" data-i18n="nav.plugins">AutoCAD Plugin'leri</a>
+        <a href="#studio" data-i18n="nav.studio">Stüdyo &amp; Hizmetler</a>
+        <a href="#contact" data-i18n="nav.contact">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Bilingual TR / EN Switcher -->
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="tr" aria-pressed="true">TR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="#plugins" class="btn btn-primary btn-sm header-cta" data-i18n="nav.cta">Plugin Mağazası</a>
+
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Menü" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow mono" data-i18n="hero.coord">
+            41.0082° N · 28.9784° E · MİMARLIK &amp; CAD MÜHENDİSLİĞİ
+          </div>
+          <h1 class="hero-title">
+            <span data-i18n="hero.titleLine1">Mimari Hassasiyet.</span><br />
+            <span class="title-accent" data-i18n="hero.titleLine2">Akıllı AutoCAD Araçları.</span>
+          </h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            MS Arch Studio; çağdaş mimari tasarım projelerini ve mimarlık öğrencileri ile ofisler için geliştirilen yüksek verimli AutoCAD eklentilerini tek çatı altında buluşturur.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#plugins" class="btn btn-primary btn-lg">
+              <span data-i18n="hero.btnPlugins">AutoCAD Plugin'lerini İncele</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#projects" class="btn btn-outline btn-lg" data-i18n="hero.btnPortfolio">
+              Portfolyoyu Keşfet
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-val mono" data-i18n="hero.stat1Val">AutoCAD 2021–2026</div>
+              <div class="stat-label" data-i18n="hero.stat1Label">Tam Sürüm Uyumluluğu</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-val mono" data-i18n="hero.stat2Val">Öğrenci &amp; Ofis</div>
+              <div class="stat-label" data-i18n="hero.stat2Label">Esnek Lisans Seçenekleri</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-val mono" data-i18n="hero.stat3Val">%60+ Hız</div>
+              <div class="stat-label" data-i18n="hero.stat3Label">Çizim &amp; Pafta Otomasyonu</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="arch-frame">
+            <span class="reg-mark tl" aria-hidden="true">+</span>
+            <span class="reg-mark tr" aria-hidden="true">+</span>
+            <span class="reg-mark bl" aria-hidden="true">+</span>
+            <span class="reg-mark br" aria-hidden="true">+</span>
+
+            <div class="hero-image-wrap">
+              <img src="./assets/hero-arch.jpg" alt="MS Arch Studio Architectural Pavilion" class="hero-image" />
+              <div class="hero-image-caption">
+                <span class="mono" data-i18n="hero.frameTag">SEÇİLİ ÇALIŞMA · 2026</span>
+                <strong data-i18n="hero.frameTitle">Kıyı Beton &amp; Ahşap Pavyonu</strong>
+              </div>
+            </div>
+
+            <a href="#plugins" class="hero-float-card">
+              <div class="float-dot" aria-hidden="true"></div>
+              <div>
+                <div class="mono float-label" data-i18n="hero.floatLabel">CAD MAĞAZASI HAZIR</div>
+                <div class="float-title" data-i18n="hero.floatTitle">4+ AutoCAD Eklentisi</div>
+                <div class="float-sub mono" data-i18n="hero.floatSub">Anında indirme · .bundle / .dll</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DUAL AUDIENCE SECTION (STUDENTS & ARCHITECTURE FIRMS) -->
+    <section class="audience-section">
+      <div class="container">
+        <div class="section-head centered">
+          <span class="eyebrow mono" data-i18n="audience.eyebrow">KİMİN İÇİN?</span>
+          <h2 class="section-title" data-i18n="audience.title">Hem Mimarlık Öğrencileri Hem Profesyonel Ofisler İçin</h2>
+        </div>
+
+        <div class="audience-grid">
+          <!-- Students Card -->
+          <article class="audience-card">
+            <div class="audience-top">
+              <span class="pill pill-blue mono" data-i18n="audience.studentBadge">MİMARLIK ÖĞRENCİLERİ</span>
+              <span class="audience-num mono">01</span>
+            </div>
+            <h3 data-i18n="audience.studentTitle">Jüri gecelerinde zaman kazanın, paftalarınızı profesyonelleştirin.</h3>
+            <p data-i18n="audience.studentDesc">
+              Katman karmaşası, metraj hesapları ve pafta çıktılarıyla saatler kaybetmeyin. Öğrenci dostu fiyatlandırma ve ücretsiz başlangıç araçlarıyla doğrudan tasarıma odaklanın.
+            </p>
+            <ul class="check-list" id="studentPointsList"></ul>
+            <a href="#plugins" class="text-link" id="jumpStudentPlugins">
+              <span data-i18n="audience.studentCta">Öğrenci Lisanslarını Gör</span> →
+            </a>
+          </article>
+
+          <!-- Firms Card -->
+          <article class="audience-card audience-card-dark">
+            <div class="audience-top">
+              <span class="pill pill-amber mono" data-i18n="audience.firmBadge">MİMARLIK ŞİRKETLERİ &amp; OFİSLER</span>
+              <span class="audience-num mono">02</span>
+            </div>
+            <h3 data-i18n="audience.firmTitle">Ekip standartlarını sabitleyin, uygulama projelerini hızlandırın.</h3>
+            <p data-i18n="audience.firmDesc">
+              Büyük ölçekli projelerde tüm ekip için tek tip katman, metraj ve toplu çıktı disiplini kurun. İhtiyacınıza özel kurumsal AutoCAD (.NET / AutoLISP) yazılımı da geliştiriyoruz.
+            </p>
+            <ul class="check-list" id="firmPointsList"></ul>
+            <a href="#plugins" class="text-link" id="jumpFirmPlugins">
+              <span data-i18n="audience.firmCta">Ofis Çözümlerini İncele</span> →
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section class="section portfolio-section" id="projects">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <span class="eyebrow mono" data-i18n="projects.eyebrow">PORTFOLYO</span>
+            <h2 class="section-title" data-i18n="projects.title">Seçili Mimari &amp; Mekansal Projeler</h2>
+            <p class="section-subtitle" data-i18n="projects.subtitle">
+              Kavramsal araştırmadan uygulama projesine; malzeme dürüstlüğü, yapısal netlik ve dijital üretim araçlarıyla şekillenen çalışmalar.
+            </p>
+          </div>
+
+          <div class="filter-tabs" id="projectFilters" role="tablist">
+            <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="projects.filters.all">Tümü</button>
+            <button type="button" class="filter-btn" data-filter="architecture" data-i18n="projects.filters.architecture">Mimari</button>
+            <button type="button" class="filter-btn" data-filter="interior" data-i18n="projects.filters.interior">İç Mekan</button>
+            <button type="button" class="filter-btn" data-filter="parametric" data-i18n="projects.filters.parametric">Parametrik &amp; BIM</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- AUTOCAD PLUGINS & DIGITAL STORE SECTION (DARK CAD VIEWPORT THEME) -->
+    <section class="section cad-store-section" id="plugins">
+      <div class="cad-grid-bg" aria-hidden="true"></div>
+      <div class="container cad-inner">
+        <!-- CAD Viewport Top Status Bar -->
+        <div class="cad-status-bar mono">
+          <div class="cad-status-left">
+            <span class="status-led"></span>
+            <span>MS_ARCH_CAD_STORE.DWG</span>
+            <span class="sep">|</span>
+            <span>GRID: ON</span>
+            <span class="sep">|</span>
+            <span>OSNAP: END,INT,PER</span>
+          </div>
+          <div class="cad-status-right" id="cadCoords">
+            X: 1240.00 &nbsp; Y: 0480.00 &nbsp; Z: 0.00
+          </div>
+        </div>
+
+        <div class="section-head split cad-head">
+          <div>
+            <span class="eyebrow mono eyebrow-cyan" data-i18n="plugins.eyebrow">DİJİTAL MAĞAZA · AUTOCAD EKLENTİLERİ</span>
+            <h2 class="section-title" data-i18n="plugins.title">AutoCAD İş Akışınızı Otomatikleştiren Plugin'ler</h2>
+            <p class="section-subtitle" data-i18n="plugins.subtitle">
+              Mimarların günlük çizim ve uygulama projesi sorunları için bizzat sahadan doğan, hafif ve yüksek performanslı AutoCAD eklentileri.
+            </p>
+          </div>
+        </div>
+
+        <!-- CAD Showcase Banner -->
+        <div class="cad-showcase-banner">
+          <div class="cad-showcase-img-wrap">
+            <img src="./assets/cad-viewport.jpg" alt="AutoCAD Plugin Viewport Interface" />
+          </div>
+          <div class="cad-showcase-copy">
+            <div class="mono cad-tag">AUTOCAD .NET API &amp; AUTOLISP</div>
+            <h3 data-i18n="plugins.cadBannerTitle">Sıfır Karmaşa, Maksimum Çizim Hızı</h3>
+            <p data-i18n="plugins.cadBannerDesc">
+              Tüm eklentiler AutoCAD .NET API ve optimize edilmiş LISP mimarisiyle geliştirilir. Satın alma sonrası indirme dosyası, kurulum rehberi ve lisans anahtarı anında iletilir.
+            </p>
+            <div class="cad-platforms mono">
+              <span>Lemon Squeezy</span>
+              <span>Gumroad</span>
+              <span>Shopier</span>
+              <span>Autodesk App Store</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Store Controls: License Switcher + Category Filters -->
+        <div class="store-toolbar">
+          <div class="license-toggle-wrap">
+            <span class="mono license-label" data-i18n="plugins.licenseLabel">Lisans Tipi:</span>
+            <div class="license-toggle" role="group" aria-label="License Tier">
+              <button type="button" class="license-btn is-active" data-license="student" data-i18n="plugins.licenseStudent">
+                Öğrenci / Bireysel
+              </button>
+              <button type="button" class="license-btn" data-license="studio" data-i18n="plugins.licenseStudio">
+                Ofis / Ticari (5 Koltuk)
+              </button>
+            </div>
+          </div>
+
+          <div class="filter-tabs filter-tabs-dark" id="pluginFilters" role="tablist">
+            <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="plugins.filters.all">Tümü</button>
+            <button type="button" class="filter-btn" data-filter="automation" data-i18n="plugins.filters.automation">Otomasyon</button>
+            <button type="button" class="filter-btn" data-filter="detailing" data-i18n="plugins.filters.detailing">Detay &amp; Pafta</button>
+            <button type="button" class="filter-btn" data-filter="export" data-i18n="plugins.filters.export">Metraj &amp; Export</button>
+            <button type="button" class="filter-btn" data-filter="free" data-i18n="plugins.filters.free">Ücretsiz</button>
+          </div>
+        </div>
+
+        <!-- Plugin Product Cards Grid -->
+        <div class="plugins-grid" id="pluginsGrid"></div>
+
+        <!-- Custom Plugin Development Banner -->
+        <div class="custom-plugin-cta">
+          <div>
+            <h3 data-i18n="plugins.customBannerTitle">Ofisinize özel bir AutoCAD eklentisine mi ihtiyacınız var?</h3>
+            <p data-i18n="plugins.customBannerDesc">
+              Tekrar eden çizim, blok, metraj veya Excel entegrasyonu süreçlerinizi ofisinize özel geliştirilen bir plugin ile otomatikleştirelim.
+            </p>
+          </div>
+          <a href="#contact" class="btn btn-cyan btn-lg" data-i18n="plugins.customBannerBtn">Özel Plugin Teklifi Al</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDIO, SERVICES & FAQ SECTION -->
+    <section class="section studio-section" id="studio">
+      <div class="container">
+        <div class="studio-intro-grid">
+          <div>
+            <span class="eyebrow mono" data-i18n="studio.eyebrow">KURUMSAL · MS ARCH STUDIO</span>
+            <h2 class="section-title" data-i18n="studio.title">Tasarım Stüdyosu ve Mimari Yazılım Mühendisliği</h2>
+          </div>
+          <p class="studio-lead" data-i18n="studio.intro">
+            MS Arch Studio, mimari tasarım pratiğini çağdaş yazılım geliştirme disipliniyle birleştirir. Bir yandan nitelikli yapılar ve iç mekanlar tasarlarken, diğer yandan mimarların her gün kullandığı CAD süreçlerini daha akıllı hale getiren araçlar üretiyoruz.
+          </p>
+        </div>
+
+        <div class="services-grid" id="servicesGrid"></div>
+
+        <!-- 3-Step Digital Delivery Strip -->
+        <div class="delivery-box">
+          <div class="delivery-head">
+            <span class="eyebrow mono" data-i18n="studio.deliveryEyebrow">GÜVENLİ DİJİTAL TESLİMAT</span>
+            <h3 data-i18n="studio.deliveryTitle">Plugin Satın Alma &amp; Kurulum Süreci</h3>
+          </div>
+          <div class="steps-grid" id="deliverySteps"></div>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div class="faq-block">
+          <h3 class="faq-title" data-i18n="studio.faqTitle">Sıkça Sorulan Sorular</h3>
+          <div class="faq-list" id="faqList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow mono" data-i18n="contact.eyebrow">İLETİŞİM &amp; İŞ BİRLİĞİ</span>
+          <h2 class="section-title" data-i18n="contact.title">Bir Proje veya Özel Plugin Üzerinde Konuşalım</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">
+            Mimari proje talepleri, kurumsal çoklu lisans alımları, özel AutoCAD eklenti geliştirme veya öğrenci desteği için bize ulaşın.
+          </p>
+
+          <div class="availability-pill">
+            <span class="avail-dot" aria-hidden="true"></span>
+            <span data-i18n="contact.status">Yeni projeler &amp; özel plugin geliştirme için müsait</span>
+          </div>
+
+          <div class="contact-details">
+            <div class="detail-row">
+              <span class="mono detail-key" data-i18n="contact.emailLabel">E-posta</span>
+              <a href="mailto:info@msarchstudio.com" id="contactEmailLink" class="detail-val">info@msarchstudio.com</a>
+            </div>
+            <div class="detail-row">
+              <span class="mono detail-key" data-i18n="contact.locationLabel">Konum</span>
+              <span id="contactLocationVal" class="detail-val">İstanbul, Türkiye · Global</span>
+            </div>
+            <div class="detail-row">
+              <span class="mono detail-key" data-i18n="contact.channelsLabel">Platformlar</span>
+              <div class="social-links mono">
+                <a href="#" id="socInstagram" target="_blank" rel="noopener">Instagram</a>
+                <a href="#" id="socLinkedin" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="#" id="socYoutube" target="_blank" rel="noopener">YouTube</a>
+                <a href="#" id="socAutodesk" target="_blank" rel="noopener">Autodesk Store</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="fName" data-i18n="contact.form.name">Ad Soyad / Ofis Adı</label>
+            <input type="text" id="fName" name="name" required placeholder="Örn. Mimar Ahmet Yılmaz / Studio X" />
+          </div>
+
+          <div class="form-group">
+            <label for="fEmail" data-i18n="contact.form.email">E-posta Adresiniz</label>
+            <input type="email" id="fEmail" name="email" required placeholder="ornek@ofisiniz.com" />
+          </div>
+
+          <div class="form-group">
+            <label for="fTopic" data-i18n="contact.form.topic">Konu</label>
+            <select id="fTopic" name="topic"></select>
+          </div>
+
+          <div class="form-group">
+            <label for="fMessage" data-i18n="contact.form.message">Mesajınız</label>
+            <textarea id="fMessage" name="message" rows="4" required placeholder="Projenizden veya ihtiyacınız olan AutoCAD aracından kısaca bahsedin..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="contact.form.submit">
+            Mesajı Gönder
+          </button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">MS Arch Studio</div>
+        <p class="footer-tagline" data-i18n="footer.tagline">Mimari Tasarım Stüdyosu &amp; AutoCAD Otomasyon Araçları.</p>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title mono" data-i18n="footer.colNav">Gezinme</div>
+        <a href="#projects" data-i18n="nav.projects">Projeler</a>
+        <a href="#plugins" data-i18n="nav.plugins">AutoCAD Plugin'leri</a>
+        <a href="#studio" data-i18n="nav.studio">Stüdyo &amp; Hizmetler</a>
+        <a href="#contact" data-i18n="nav.contact">İletişim</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title mono" data-i18n="footer.colStore">Mağaza &amp; Destek</div>
+        <a href="#plugins" data-i18n="footer.storeLink1">Öğrenci Lisansları</a>
+        <a href="#plugins" data-i18n="footer.storeLink2">Ofis / Ticari Paketler</a>
+        <a href="#contact" data-i18n="footer.storeLink3">Özel Plugin Talebi</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title mono" data-i18n="footer.colLegal">Dil &amp; İletişim</div>
+        <div class="lang-switch lang-switch-footer" role="group" aria-label="Footer language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="tr">TR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="mailto:info@msarchstudio.com" class="mono footer-email">info@msarchstudio.com</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span class="mono">© <span id="yearSpan">2027</span> MS Arch Studio. <span data-i18n="footer.rights">Tüm hakları saklıdır.</span></span>
+      <span class="mono">HTML · CSS · JS · TR/EN</span>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE DETAIL MODAL (PROJECTS & PLUGINS) -->
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Kapat">×</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
